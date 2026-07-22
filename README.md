@@ -1,3 +1,11 @@
+
+
+![Vicious Logo](assets/vicious-logo.png)
+
+
+
+© 2026 Love. All rights reserved.
+
 # Vicious Sandbox
 
 A lightweight React Native application for executing JavaScript code in a
